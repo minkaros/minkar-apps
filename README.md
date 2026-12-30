@@ -7,6 +7,8 @@ Minkar SDK, without Minkar's source tree.
 
 | App | What it does | Bundle identifier |
 | --- | --- | --- |
+| Archive Manager | Expands archives: zip, tar, gzip, bzip2 and xz | `org.minkar.ArchiveManager` |
+| Calculator | Basic, scientific and programmer's, with a paper tape | `org.minkar.Calculator` |
 | Disks | Disks, volumes and disk images | `org.minkar.Disks` |
 | Document Viewer | PDF documents: read, search and copy | `org.minkar.DocumentViewer` |
 | Image Viewer | Pictures, their details and a slideshow | `org.minkar.ImageViewer` |
