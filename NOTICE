@@ -9,5 +9,9 @@ The apps are written for Minkar and licensed under the BSD 2-Clause License
   icons: separate data files that keep their license; no code links with
   them (AppsCommon/Icons: the sources, COPYING, AUTHORS, README.md)
 
+- libvterm (Paul Evans) - MIT, Terminal's emulator: fetched when it is built,
+  by the SHA-256 in Terminal/libvterm/MANIFEST, and built into it; its license
+  goes in the app (Resources/Licenses)
+
 The apps are built with the Minkar SDK and the Minkar toolchain, which are
 not part of this repository and carry their own notices.
