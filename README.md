@@ -12,8 +12,10 @@ Minkar SDK, without Minkar's source tree.
 | Disks | Disks, volumes and disk images | `org.minkar.Disks` |
 | Document Viewer | PDF documents: read, search and copy | `org.minkar.DocumentViewer` |
 | Image Viewer | Pictures, their details and a slideshow | `org.minkar.ImageViewer` |
+| Logs | The system's messages and crash reports, with filters | `org.minkar.Logs` |
 | Screenshot | The screen, a window or a region, as a picture | `org.minkar.Screenshot` |
 | System Information | The machine's hardware, network and software, by category | `org.minkar.SystemInformation` |
+| System Monitor | The processes, and the use of processor, memory, disk and network | `org.minkar.SystemMonitor` |
 
 The rest of Atlas's apps come here a few at a time
 ([Structure.md](https://github.com/minkaros/minkar/blob/devel/Docs/Structure.md),
