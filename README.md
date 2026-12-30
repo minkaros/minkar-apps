@@ -7,9 +7,13 @@ Minkar SDK, without Minkar's source tree.
 
 | App | What it does | Bundle identifier |
 | --- | --- | --- |
+| Disks | Disks, volumes and disk images | `org.minkar.Disks` |
+| Document Viewer | PDF documents: read, search and copy | `org.minkar.DocumentViewer` |
+| Image Viewer | Pictures, their details and a slideshow | `org.minkar.ImageViewer` |
+| Screenshot | The screen, a window or a region, as a picture | `org.minkar.Screenshot` |
 | System Information | The machine's hardware, network and software, by category | `org.minkar.SystemInformation` |
 
-The rest of Atlas's apps come here one at a time
+The rest of Atlas's apps come here a few at a time
 ([Structure.md](https://github.com/minkaros/minkar/blob/devel/Docs/Structure.md),
 step R4). Until each one does, it is in Minkar's tree.
 
