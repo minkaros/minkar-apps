@@ -1,0 +1,9 @@
+# The Minkar SDK the apps are checked against when they are built alone.
+# This version is a development build and is not published: SDKs are
+# published from Minkar's release tags only, and the first will come with its
+# next release; a url line goes here then. Until then the commit below of
+# minkaros/minkar makes the same archive, with the same SHA-256
+# (tools/sdk/package.py).
+version 25.5.3-2
+commit 21db1b2bf8fb354a2e2a6d0799663fa5a91c16b7
+sha256 a27ba6f5f00e62df38d7a3407cb9e0ccf928b3c17424da6bc2cca331c7a3bace

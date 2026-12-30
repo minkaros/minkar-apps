@@ -1,0 +1,13 @@
+Minkar's apps
+
+Copyright (c) 2026 The Minkar contributors
+
+The apps are written for Minkar and licensed under the BSD 2-Clause License
+(LICENSE), but for what follows, which keeps its own license.
+
+- Faience and Faenza icon themes (Matthieu James) - GPL-3.0, the apps'
+  icons: separate data files that keep their license; no code links with
+  them (AppsCommon/Icons: the sources, COPYING, AUTHORS, README.md)
+
+The apps are built with the Minkar SDK and the Minkar toolchain, which are
+not part of this repository and carry their own notices.

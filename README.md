@@ -1,0 +1,35 @@
+# Minkar's apps
+
+The applications of Atlas, [Minkar](https://github.com/minkaros/minkar)'s
+desktop, that are not part of the system's core. They use only the system's
+public frameworks, as any other application does: they are built against the
+Minkar SDK, without Minkar's source tree.
+
+| App | What it does | Bundle identifier |
+| --- | --- | --- |
+| System Information | The machine's hardware, network and software, by category | `org.minkar.SystemInformation` |
+
+The rest of Atlas's apps come here one at a time
+([Structure.md](https://github.com/minkaros/minkar/blob/devel/Docs/Structure.md),
+step R4). Until each one does, it is in Minkar's tree.
+
+- To build them: [BUILDING.md](BUILDING.md).
+- To test them: [Tests/README.md](Tests/README.md).
+
+## What is where
+
+- One directory per app: its sources, its `Makefile` and its `MANIFEST`, which
+  says the least SDK it needs.
+- `AppsCommon`: what several apps share.
+- `Tests`: the apps' tests.
+- `sdk.manifest` and `toolchain.manifest`: the SDK and the toolchain, pinned
+  by SHA-256.
+
+Minkar's image takes the apps from a commit of this repository that Minkar
+pins, and builds them with `build.sh` against the SDK it has just built.
+
+## License
+
+BSD 2-Clause ([LICENSE](LICENSE)). The icons are GPL-3.0 data files; see
+[NOTICE](NOTICE). Trademarks: Minkar's
+[TRADEMARKS.md](https://github.com/minkaros/minkar/blob/devel/TRADEMARKS.md).
