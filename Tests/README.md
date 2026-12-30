@@ -18,6 +18,7 @@ is not part of this repository. It defines these:
 | `guest_pointer X Y [1\|0]` | puts the pointer at that point of the screen, from its top left; then, with 1, presses the left button, and with 0 releases it |
 | `guest_screen FILE` | saves the screen in FILE, on your machine, as a binary PPM |
 | `guest_put FILE PATH` | copies FILE, of your machine, to PATH in the system |
+| `guest_cc FILE SOURCE... [FLAG...]` | builds a program for the system from the sources, in FILE, with the SDK and the toolchain `build.sh` uses; the flags are clang's |
 
 A key is named as QEMU names it (`down`, `ret`, `meta_l`, `c`). The system must
 be at Atlas's desktop, with a user logged in and nothing else open, on a screen
