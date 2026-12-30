@@ -25,7 +25,8 @@ be at Atlas's desktop, with a user logged in and nothing else open, on a screen
 of 1024x768. Your machine needs `python3`, `ffmpeg` for Image Viewer's test, and
 `gzip`, `bzip2` and `xz` for Archive Manager's.
 A test keeps its files in the directory `$WORK`, which `run.sh` makes and
-removes.
+removes. Terminal's builds libvterm, the release `Terminal/libvterm/MANIFEST`
+pins: from `$CACHE`, as `build.sh` leaves it, or fetched into `$WORK`.
 
 Never put an address, an account, a password or a key in a test: they belong to
 the driver.

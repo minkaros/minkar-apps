@@ -16,6 +16,7 @@ Minkar SDK, without Minkar's source tree.
 | Screenshot | The screen, a window or a region, as a picture | `org.minkar.Screenshot` |
 | System Information | The machine's hardware, network and software, by category | `org.minkar.SystemInformation` |
 | System Monitor | The processes, and the use of processor, memory, disk and network | `org.minkar.SystemMonitor` |
+| Terminal | A terminal, with tabs, colors and its own preferences | `org.minkar.Terminal` |
 
 The rest of Atlas's apps come here a few at a time
 ([Structure.md](https://github.com/minkaros/minkar/blob/devel/Docs/Structure.md),
