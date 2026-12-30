@@ -22,7 +22,8 @@ is not part of this repository. It defines these:
 
 A key is named as QEMU names it (`down`, `ret`, `meta_l`, `c`). The system must
 be at Atlas's desktop, with a user logged in and nothing else open, on a screen
-of 1024x768. Your machine needs `python3`, and `ffmpeg` for Image Viewer's test.
+of 1024x768. Your machine needs `python3`, `ffmpeg` for Image Viewer's test, and
+`gzip`, `bzip2` and `xz` for Archive Manager's.
 A test keeps its files in the directory `$WORK`, which `run.sh` makes and
 removes.
 
