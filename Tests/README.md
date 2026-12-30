@@ -7,16 +7,23 @@ Minkar: it opens the app, types, and reads what the app shows.
 
 The tests do not know how that system runs or how it is reached. That is the
 driver's: a file of shell functions which you write for your machine, and which
-is not part of this repository. It defines three:
+is not part of this repository. It defines these:
 
 | Function | What it does |
 | --- | --- |
 | `guest COMMAND` | runs a shell command line in the system, as an administrator, and prints its output |
 | `guest_keys KEY...` | presses and releases each key in turn, on the system's keyboard |
 | `guest_combo KEY...` | presses the keys together |
+| `guest_type TEXT` | types the text |
+| `guest_pointer X Y [1\|0]` | puts the pointer at that point of the screen, from its top left; then, with 1, presses the left button, and with 0 releases it |
+| `guest_screen FILE` | saves the screen in FILE, on your machine, as a binary PPM |
+| `guest_put FILE PATH` | copies FILE, of your machine, to PATH in the system |
 
 A key is named as QEMU names it (`down`, `ret`, `meta_l`, `c`). The system must
-be at Atlas's desktop, with a user logged in and nothing else open.
+be at Atlas's desktop, with a user logged in and nothing else open, on a screen
+of 1024x768. Your machine needs `python3`, and `ffmpeg` for Image Viewer's test.
+A test keeps its files in the directory `$WORK`, which `run.sh` makes and
+removes.
 
 Never put an address, an account, a password or a key in a test: they belong to
 the driver.

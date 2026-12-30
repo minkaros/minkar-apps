@@ -11,9 +11,10 @@ here=$(cd "$(dirname "$0")" && pwd)
 source "$here/lib.sh"
 source "$1" || exit 2
 shift
-for f in guest guest_keys guest_combo; do
+for f in guest guest_keys guest_combo guest_type guest_pointer guest_screen guest_put; do
 	declare -F $f > /dev/null || { echo "run.sh: the driver has no $f" >&2; exit 2; }
 done
+WORK=$(mktemp -d) && trap 'rm -rf "$WORK"' EXIT || exit 1
 [ $# -gt 0 ] || set -- $(cd "$here" && ls *.test.sh | sed 's/\.test\.sh$//')
 for app; do
 	echo "-- $app"
