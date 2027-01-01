@@ -17,10 +17,12 @@ Minkar SDK, without Minkar's source tree.
 | System Information | The machine's hardware, network and software, by category | `org.minkar.SystemInformation` |
 | System Monitor | The processes, and the use of processor, memory, disk and network | `org.minkar.SystemMonitor` |
 | Terminal | A terminal, with tabs, colors and its own preferences | `org.minkar.Terminal` |
+| Text Editor | Plain and rich text, in tabs: find and replace, encodings, printing | `org.minkar.TextEditor` |
 
-The rest of Atlas's apps come here a few at a time
+They came from Minkar's tree, with their history
 ([Structure.md](https://github.com/minkaros/minkar/blob/devel/Docs/Structure.md),
-step R4). Until each one does, it is in Minkar's tree.
+step R4). What is the system's own stays there: the Dock, Files, the login
+window, the menu bar and System Preferences.
 
 - To build them: [BUILDING.md](BUILDING.md).
 - To test them: [Tests/README.md](Tests/README.md).

@@ -4,6 +4,6 @@
 # next release; a url line goes here then. Until then the commit below of
 # minkaros/minkar makes the same archive, with the same SHA-256
 # (tools/sdk/package.py).
-version 25.5.3-2
-commit 21db1b2bf8fb354a2e2a6d0799663fa5a91c16b7
-sha256 a27ba6f5f00e62df38d7a3407cb9e0ccf928b3c17424da6bc2cca331c7a3bace
+version 25.5.3-3
+commit 66420363dac76fbbdd3065f2e4fd9948a7c5d8fb
+sha256 66d85e75a8d8dc0d931aafb669201df790cf8f47d75725c2831dd525c51b5518

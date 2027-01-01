@@ -8,8 +8,8 @@ On Linux, x86-64 (Ubuntu 24.04 is what they are built on). It takes `bmake`,
 and the two things the manifests pin: the toolchain, which the build fetches,
 and the SDK.
 
-    ./build.sh minkar-sdk-25.5.3-2.tar.xz                     # every app
-    ./build.sh minkar-sdk-25.5.3-2.tar.xz SystemInformation   # one
+    ./build.sh minkar-sdk-25.5.3-3.tar.xz                     # every app
+    ./build.sh minkar-sdk-25.5.3-3.tar.xz SystemInformation   # one
 
 The apps are left in `build/root`, at the place they have in the system
 (`build/root/System/Applications/Utilities/SystemInformation.app`), signed ad
@@ -21,7 +21,7 @@ SDKs are published with Minkar's releases, and the first will come with the
 next one. Until then the archive is made from Minkar's tree, once built, at the
 commit `sdk.manifest` names; it is the same archive, byte for byte:
 
-    python3 -B tools/sdk/package.py 25.5.3-2 \
+    python3 -B tools/sdk/package.py 25.5.3-3 \
         <build>/Developer/Platforms/Minkar.platform/Developer/SDKs/Minkar.sdk \
         <build>/Developer/Platforms/Minkar.platform/Developer/Toolchains/Default.xctoolchain OUT
 
